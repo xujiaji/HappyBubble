@@ -57,6 +57,7 @@ public class MainActivity extends Activity implements View.OnClickListener, Seek
         findViewById(R.id.bdOrange).setOnClickListener(this);
         findViewById(R.id.bdBlue).setOnClickListener(this);
         findViewById(R.id.bdGreen).setOnClickListener(this);
+        findViewById(R.id.bdPurple).setOnClickListener(this);
 
         findViewById(R.id.tvNextPage).setOnClickListener(this);
         findViewById(R.id.btnImageBg).setOnClickListener(this);
